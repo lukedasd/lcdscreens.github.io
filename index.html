@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LCD Screens</title>
+
+</head>
+
+<body>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    nav {
+      background: #333;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background: #555;
+    }
+
+    nav a.active {
+      background: #0066cc;
+    }
+
+    .page {
+      display: none;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    h1 {
+      color: #333;
+      margin-bottom: 1.5rem;
+      font-size: 2.5rem;
+    }
+
+    h2 {
+      color: #555;
+      margin: 1.5rem 0 1rem;
+      font-size: 1.8rem;
+    }
+
+    ol {
+      margin-left: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    li {
+      margin: 0.5rem 0;
+      font-size: 1.1rem;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      margin: 1rem 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .tn {
+      height: 200px;
+      width: 20;
+    }
+
+    .ips {
+      height: 200px;
+      width: 20;
+    }
+
+    .hi {
+      height: 200px;
+      width: 20;
+    }
+  </style>
+  <nav>
+    <ul>
+      <li><a href="#" data-page="home" class="nav-link active">Home</a></li>
+      <li><a href="#" data-page="tn" class="nav-link">TN</a></li>
+      <li><a href="#" data-page="ips" class="nav-link">IPS</a></li>
+      <li><a href="#" data-page="va" class="nav-link">VA</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Page -->
+  <div id="home" class="page active">
+    <img src="https://res.cloudinary.com/dggzkb4de/image/upload/v1759952572/4-13_hfwzku.png" class="hi" alt="LCD Technology">
+    <h1>About LCD Technology</h1>
+    <p>Liquid Crystal Display (LCD) technology has revolutionized the way we view digital content. From monitors to televisions and smartphones, LCD screens are everywhere.</p>
+    <p>This website provides information about the different types of LCD panel technologies and their characteristics.</p>
+  </div>
+
+  <!-- TN Page -->
+  <div id="tn" class="page">
+    <h1>Twisted Nematic (TN)</h1>
+    <img src="https://res.cloudinary.com/dggzkb4de/image/upload/v1760556300/download_1_f5q5zv.png" class="tn" alt="TN Panel Diagram">
+
+    <h2>Advantages</h2>
+    <ul>
+      <li>Fastest pixel response times minimize motion blur</li>
+      <li>Lowest input lag for competitive gaming</li>
+      <li>Most affordable LCD technology</li>
+      <li>Low power consumption</li>
+      <li>Can achieve very high refresh rates (240Hz-360Hz)</li>
+    </ul>
+
+    <h2>Disadvantages</h2>
+    <ul>
+      <li>Poor viewing angles - colors shift when viewed off-center</li>
+      <li>Limited color accuracy (6-bit panels often use dithering)</li>
+      <li>Lower contrast ratios result in grayish blacks</li>
+      <li>Color banding in gradients</li>
+      <li>Not suitable for professional color work</li>
+    </ul>
+
+    <h2>Best For</h2>
+    <p>Competitive FPS gaming (CS:GO, Valorant, Apex Legends), esports professionals, budget-conscious users, and applications where speed is more important than color accuracy.</p>
+
+    <h2>Popular TN Monitors</h2>
+    <ul>
+      <li>ASUS VG248QE - 144Hz gaming classic</li>
+      <li>BenQ ZOWIE XL2546K - 240Hz esports monitor</li>
+      <li>Alienware AW2521H - 360Hz professional gaming</li>
+    </ul>
+  </div>
+
+  <!-- IPS Page -->
+  <div id="ips" class="page">
+    <h1>In-Plane Switching (IPS)</h1>
+    <img src="https://res.cloudinary.com/dggzkb4de/image/upload/v1760556330/ips_rtusup.png" class="ips" alt="IPS Panel Diagram">
+    <p>IPS panels were developed by Hitachi in 1996 to address the limitations of TN technology. They offer superior color accuracy and wider viewing angles, making them the gold standard for professional displays and smartphones.</p>
+
+    <h2>How It Works</h2>
+    <p>IPS panels arrange liquid crystals parallel to the glass substrates. When voltage is applied, the crystals rotate in the same plane (hence "in-plane switching"). This design maintains consistent color and brightness regardless of viewing angle.</p>
+
+    <h2>Technical Specifications</h2>
+    <ul>
+      <li><strong>Response Time:</strong> 4-8ms (gray-to-gray), newer models: 1-4ms</li>
+      <li><strong>Refresh Rate:</strong> 60Hz to 240Hz (360Hz in latest models)</li>
+      <li><strong>Viewing Angles:</strong> 178°/178° (H/V)</li>
+      <li><strong>Contrast Ratio:</strong> 1000:1 to 1500:1</li>
+      <li><strong>Color Gamut:</strong> 95-100% sRGB, 90-99% DCI-P3, up to 99% Adobe RGB</li>
+      <li><strong>Brightness:</strong> 250-500 nits (some HDR models up to 1000+ nits)</li>
+      <li><strong>Price Range:</strong> $200-$1000+ (24-27" monitors)</li>
+    </ul>
+
+    <h2>Advantages</h2>
+    <ul>
+      <li>Excellent color accuracy (Delta E < 2 in professional models)</li>
+      <li>Consistent image quality at any viewing angle (178°)</li>
+      <li>True 8-bit or 10-bit color depth without dithering</li>
+      <li>Better suited for color-critical work</li>
+      <li>No color shifting when viewed from the side</li>
+      <li>Wider brightness range for HDR support</li>
+    </ul>
+
+    <h2>Disadvantages</h2>
+    <ul>
+      <li>Higher response times than TN (though gap is closing)</li>
+      <li>More expensive than TN panels</li>
+      <li>Lower contrast than VA panels</li>
+      <li>IPS glow - visible light bleeding in dark corners</li>
+      <li>Higher power consumption</li>
+      <li>Blacks appear grayish compared to VA</li>
+    </ul>
+
+    <h2>IPS Variants</h2>
+    <ul>
+      <li><strong>S-IPS (Super IPS):</strong> Improved color and contrast</li>
+      <li><strong>E-IPS (Enhanced IPS):</strong> Lower cost, faster production</li>
+      <li><strong>P-IPS (Professional IPS):</strong> Best color accuracy</li>
+      <li><strong>H-IPS (Horizontal IPS):</strong> Better contrast and white uniformity</li>
+      <li><strong>AH-IPS (Advanced High-performance IPS):</strong> Higher pixel density, lower power</li>
+      <li><strong>Nano IPS:</strong> Quantum dot layer for wider color gamut</li>
+      <li><strong>Fast IPS:</strong> 1ms response time for gaming</li>
+    </ul>
+
+    <h2>Best For</h2>
+    <p>Graphic design, photo editing, video production, 3D rendering, color grading, general productivity, content consumption, and modern gaming where visuals matter more than pure speed.</p>
+
+    <h2>Popular IPS Monitors</h2>
+    <ul>
+      <li>Dell UltraSharp U2723DE - Professional color work</li>
+      <li>LG 27GL850 - Fast IPS gaming (1ms, 144Hz)</li>
+      <li>ASUS ProArt PA279CV - 4K content creation</li>
+      <li>Apple Studio Display - Premium 5K IPS</li>
+    </ul>
+  </div>
+
+  <!-- VA Page -->
+  <div id="va" class="page">
+    <h1>Vertical Alignment (VA)</h1>
+    <p>VA panels were developed by Fujitsu in 1996 as a middle ground between TN and IPS technologies. They offer the best contrast ratios of all LCD technologies, making them ideal for watching movies and content with dark scenes.</p>
+
+    <h2>How It Works</h2>
+    <p>VA panels align liquid crystals perpendicular (vertical) to the glass substrates when no voltage is applied, blocking nearly all backlight and producing deep blacks. When voltage is applied, the crystals tilt to allow light through. This vertical arrangement creates superior contrast ratios.</p>
+
+    <h2>Technical Specifications</h2>
+    <ul>
+      <li><strong>Response Time:</strong> 4-12ms (gray-to-gray), modern models: 1-5ms</li>
+      <li><strong>Refresh Rate:</strong> 60Hz to 240Hz</li>
+      <li><strong>Viewing Angles:</strong> 178°/178° (H/V) - though color shift more than IPS</li>
+      <li><strong>Contrast Ratio:</strong> 2500:1 to 6000:1 (native, non-dynamic)</li>
+      <li><strong>Color Gamut:</strong> 90-100% sRGB, up to 95% DCI-P3</li>
+      <li><strong>Brightness:</strong> 250-600 nits</li>
+      <li><strong>Price Range:</strong> $150-$700 (24-32" monitors)</li>
+    </ul>
+
+    <h2>Advantages</h2>
+    <ul>
+      <li>Highest contrast ratios - 3x to 6x better than IPS</li>
+      <li>Deep, true blacks without IPS glow</li>
+      <li>Excellent for dark room viewing and movies</li>
+      <li>Better HDR performance due to local dimming compatibility</li>
+      <li>Good color accuracy (between TN and IPS)</li>
+      <li>Better value than IPS in larger curved displays</li>
+      <li>More affordable than IPS at similar specs</li>
+    </ul>
+
+    <h2>Disadvantages</h2>
+    <ul>
+      <li>Ghosting and smearing in fast-moving scenes</li>
+      <li>Slower pixel transitions (black crush in dark scenes)</li>
+      <li>Color and gamma shift at extreme angles</li>
+      <li>Inconsistent response times across different transitions</li>
+      <li>Not ideal for competitive gaming</li>
+      <li>Color accuracy slightly below IPS standards</li>
+    </ul>
+
+    <h2>VA Variants</h2>
+    <ul>
+      <li><strong>MVA (Multi-domain VA):</strong> Improved viewing angles</li>
+      <li><strong>PVA (Patterned VA):</strong> Samsung's version with better light transmission</li>
+      <li><strong>S-PVA (Super PVA):</strong> Enhanced viewing angles and response time</li>
+      <li><strong>AMVA (Advanced MVA):</strong> AU Optronics technology with improved speed</li>
+      <li><strong>SVA (Super VA):</strong> Samsung's latest with faster response and better angles</li>
+    </ul>
+
+    <h2>Best For</h2>
+    <p>Movie watching, media consumption, general office work, photo editing (non-professional), immersive single-player gaming, and users who prioritize contrast and deep blacks over pure speed. Excellent for curved ultrawide monitors.</p>
+
+    <h2>Popular VA Monitors</h2>
+    <ul>
+      <li>Samsung Odyssey G7 - 240Hz curved gaming</li>
+      <li>MSI Optix MAG274QRF-QD - Quantum Dot VA gaming</li>
+      <li>BenQ EW3270U - 4K entertainment display</li>
+      <li>Samsung Odyssey Neo G9 - 49" super ultrawide with Mini LED</li>
+    </ul>
+
+    <h2>VA vs IPS vs TN - Quick Comparison</h2>
+    <ul>
+      <li><strong>Contrast:</strong> VA (3000:1) > IPS (1000:1) > TN (800:1)</li>
+      <li><strong>Response Time:</strong> TN (1ms) > IPS (4ms) > VA (8ms)</li>
+      <li><strong>Color Accuracy:</strong> IPS > VA > TN</li>
+      <li><strong>Viewing Angles:</strong> IPS > VA > TN</li>
+      <li><strong>Price:</strong> TN < VA < IPS</li>
+    </ul>
+  </div>
+
+  <script>
+    const navLinks = document.querySelectorAll('.nav-link');
+    const pages = document.querySelectorAll('.page');
+    navLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const targetPage = link.getAttribute('data-page');
+        // Hide all pages
+        pages.forEach(page => page.classList.remove('active'));
+        // Remove active class from all nav links
+        navLinks.forEach(navLink => navLink.classList.remove('active'));
+        // Show target page
+        document.getElementById(targetPage).classList.add('active');
+        // Add active class to clicked link
+        link.classList.add('active');
+      });
+    });
+  </script>
+</body>
+
+</html>
